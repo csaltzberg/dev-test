@@ -1,17 +1,17 @@
 {
  "version": 2,
  "plan": "Power",
- "used_pct": 1,
- "remaining_pct": 99,
- "checked_at": "2026-12-07T04:23:37-05:00",
- "checked_label": "Mon Dec 7, 2026 4:23 AM EST",
+ "used_pct": 8,
+ "remaining_pct": 92,
+ "checked_at": "2026-12-07T10:24:12.706774-05:00",
+ "checked_label": "Mon Dec 7, 2026 10:24 AM EST",
  "week_start_ms": 1796611200000,
  "week_start_label": "Sun Dec 6, 2026 9:40 PM EST",
  "reset_ms": 1797216000000,
  "reset_label": "Sun Dec 13, 2026 9:40 PM EST",
  "weekly_tokens_est_millions": 500,
- "used_tokens_est_millions": 5,
- "remaining_tokens_est_millions": 495,
+ "used_tokens_est_millions": 40,
+ "remaining_tokens_est_millions": 460,
  "thresholds": [
   50,
   75,
@@ -26,14 +26,13 @@
   {
    "t": 1796635417141,
    "pct": 1
+  },
+  {
+   "t": 1796657052706,
+   "pct": 8
   }
  ],
  "trail": [
-  {
-   "pct": 36,
-   "t": 1795749853537,
-   "ws": 1795401600000
-  },
   {
    "pct": 37,
    "t": 1795771460345,
@@ -242,6 +241,11 @@
   {
    "t": 1796635417141,
    "pct": 1,
+   "ws": 1796611200000
+  },
+  {
+   "t": 1796657052706,
+   "pct": 8,
    "ws": 1796611200000
   }
  ]
