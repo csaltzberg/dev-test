@@ -3,8 +3,8 @@
  "plan": "Power",
  "used_pct": 100,
  "remaining_pct": 0,
- "checked_at": "2026-12-31T10:24:15.930779-05:00",
- "checked_label": "Thu Dec 31, 2026 10:24 AM EST",
+ "checked_at": "2026-12-31T16:23:54.579236-05:00",
+ "checked_label": "Thu Dec 31, 2026 4:23 PM EST",
  "week_start_ms": 1798425600000,
  "week_start_label": "Sun Dec 27, 2026 9:40 PM EST",
  "reset_ms": 1799030460000,
@@ -266,6 +266,6 @@
    "ws": 1798425600000
   }
  ],
- "extra_used_pct": 36,
+ "extra_used_pct": 39,
  "extra_tokens_left_b": 1.2
 }
